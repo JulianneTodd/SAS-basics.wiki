@@ -1,5 +1,6 @@
 Welcome to the SAS-junk wiki!
 
+# **Lab 1**
 * use asterisk and a semicolon at the end to comment out;
 /*"Ctrl" + "/" pressed together will help to comment out code quickly;*/ 
 /*"Ctrl" + "/" + "shift" pressed together will uncomment code;*/ 
