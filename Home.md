@@ -80,4 +80,81 @@ Data work.one;
 	set hw.healthy_doc;
 Run;
 
+>1    LIBNAME hw 'S:\course\bios500\Weiss\Datasets';
+>NOTE: Libref HW was successfully assigned as follows:
+>      Engine:        V9
+>      Physical Name: S:\course\bios500\Weiss\Datasets
+>2    PROC CONTENTS DATA=hw.healthy_doc;
+>NOTE: Writing HTML Body file: sashtml.htm
+>3    Run;
+
+>NOTE: PROCEDURE CONTENTS used (Total process time):
+>      real time           1.10 seconds
+>      cpu time            0.25 seconds
+
+
+>4
+>5    PROC PRINT Data=hw.healthy_doc;
+>6    Run;
+
+>NOTE: There were 1469 observations read from the data set HW.HEALTHY_DOC.
+>NOTE: PROCEDURE PRINT used (Total process time):
+>      real time           4.44 seconds
+>      cpu time            4.32 seconds
+
+
+>7
+>8    PROC PRINT Data=hw.healthy_doc (Obs=97);
+>9    Var age;
+>10   Run;
+
+>NOTE: There were 97 observations read from the data set HW.HEALTHY_DOC.
+>NOTE: PROCEDURE PRINT used (Total process time):
+>      real time           0.03 seconds
+>      cpu time            0.03 seconds
+
+
+>11   LIBNAME hw 'S:\course\bios500\Weiss\Datasets';
+>NOTE: Libref HW was successfully assigned as follows:
+>      Engine:        V9
+>      Physical Name: S:\course\bios500\Weiss\Datasets
+>12   PROC CONTENTS DATA=hw.healthy_doc;
+>13   Run;
+
+>NOTE: PROCEDURE CONTENTS used (Total process time):
+>      real time           0.06 seconds
+>      cpu time            0.03 seconds
+
+
+>14
+>15   PROC PRINT Data=hw.healthy_doc;
+>16   Run;
+
+>NOTE: There were 1469 observations read from the data set HW.HEALTHY_DOC.
+>NOTE: PROCEDURE PRINT used (Total process time):
+>      real time           4.10 seconds
+>      cpu time            4.01 seconds
+
+
+>17
+>18   PROC PRINT Data=hw.healthy_doc (Obs=97);
+>19   Var age;
+>20   Run;
+
+>NOTE: There were 97 observations read from the data set HW.HEALTHY_DOC.
+>NOTE: PROCEDURE PRINT used (Total process time):
+>      real time           0.04 seconds
+>      cpu time            0.04 seconds
+
+
+>21
+>22   Data work.one;
+>23       set hw.healthy_doc;
+>24   Run;
+
+>NOTE: There were 1469 observations read from the data set HW.HEALTHY_DOC.
+>NOTE: The data set WORK.ONE has 1469 observations and 30 variables.
+>NOTE: DATA statement used (Total process time):
+>      real time           0.12 seconds
+>      cpu time            0.01 seconds
 
