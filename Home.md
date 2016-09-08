@@ -66,6 +66,7 @@ Type NUMS in searchbar to bring up line numbers
 
 ## Lab 1 HW:
 LIBNAME hw 'S:\course\bios500\Weiss\Datasets';
+
 PROC CONTENTS DATA=hw.healthy_doc;
 Run;
 
@@ -77,7 +78,7 @@ Var age;
 Run;
 
 Data work.one;
-	set hw.healthy_doc;
+set hw.healthy_doc;
 Run;
 
 ### Log Output
