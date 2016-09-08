@@ -64,21 +64,21 @@ Data bios500.exposure2; /*creates a permanent dataset*/
 	
 Type NUMS in searchbar to bring up line numbers
 
-## Lab 1 HW:
-LIBNAME hw 'S:\course\bios500\Weiss\Datasets';
+## Lab 1 HW:  
+LIBNAME hw 'S:\course\bios500\Weiss\Datasets';  
 
-PROC CONTENTS DATA=hw.healthy_doc;
-Run;
+PROC CONTENTS DATA=hw.healthy_doc;  
+Run;  
 
-PROC PRINT Data=hw.healthy_doc;
-Run;
+PROC PRINT Data=hw.healthy_doc;  
+Run;  
 
-PROC PRINT Data=hw.healthy_doc (Obs=97);
-Var age;
-Run;
+PROC PRINT Data=hw.healthy_doc (Obs=97);  
+Var age;  
+Run;  
 
-Data work.one;
-set hw.healthy_doc;
+Data work.one;  
+set hw.healthy_doc;  
 Run;
 
 ### Log Output
