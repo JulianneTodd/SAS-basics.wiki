@@ -80,6 +80,7 @@ Data work.one;
 	set hw.healthy_doc;
 Run;
 
+### Log Output
 >1    LIBNAME hw 'S:\course\bios500\Weiss\Datasets';
 >NOTE: Libref HW was successfully assigned as follows:
 >      Engine:        V9
